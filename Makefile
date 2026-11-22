@@ -2,7 +2,8 @@ PLATFORM_IOS = iOS Simulator,name=iPad mini (A17 Pro)
 PLATFORM_MACOS = macOS
 XCCOV = xcrun xccov view --report --only-targets
 SCHEME = Knob-Package
-BUILD_FLAGS = -skipMacroValidation -skipPackagePluginValidation -enableCodeCoverage YES -scheme $(SCHEME)
+CTD = -collect-test-diagnostics never
+BUILD_FLAGS = -skipMacroValidation -skipPackagePluginValidation -enableCodeCoverage YES $(CTD) -scheme $(SCHEME)
 
 default: report
 
