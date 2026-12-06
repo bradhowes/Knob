@@ -96,3 +96,7 @@ percentage-ui.txt
 .DerivedData-macOS/
 .DerivedData-macOS-ui/
 .DerivedData-iOS/
+
+/.build/
+/.workspace/
+/coverage/
